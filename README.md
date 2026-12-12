@@ -41,18 +41,19 @@ A customer shopping dataset with 3,900 rows and 18 columns (37 missing values in
 After cleaning, the data was loaded into PostgreSQL with SQLAlchemy:
 
 ```python
-import os
+from getpass import getpass
 from sqlalchemy import create_engine
 
+password = getpass("PostgreSQL password: ")
+
 engine = create_engine(
-    f"postgresql+psycopg2://{os.getenv('PG_USER')}:{os.getenv('PG_PASSWORD')}"
-    f"@localhost:5432/customer_behavior"
+    f"postgresql+psycopg2://postgres:{password}@localhost:5432/customer_behavior"
 )
 
 df.to_sql("customer", engine, if_exists="replace", index=False)
 ```
 
-> Note: database credentials are read from environment variables and are not stored in the code.
+> Note: the database password is typed when the code runs, so it is not stored in the code.
 
 ---
 
