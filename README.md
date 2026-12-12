@@ -154,5 +154,5 @@ Total revenue in the dataset is $233,081.
 
 ## 9. Author
 
-**Dilara** · Industrial Engineer · Aspiring Business / Data Analyst
+**Dilara Kizar** · Industrial Engineer · Aspiring Business / Data Analyst
 [LinkedIn](https://www.linkedin.com/in/dilarakizar/) · [GitHub](https://github.com/dilarakzr)
